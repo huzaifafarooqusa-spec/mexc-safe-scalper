@@ -426,9 +426,9 @@
     "DOTUSDT": 1793213700000
   },
   "day": {
-    "date": "2026-12-20",
-    "start_equity": 1009.3501201314865,
-    "pnl": -1.92117744010136
+    "date": "2026-12-21",
+    "start_equity": 1007.4289426913851,
+    "pnl": 0.0
   },
   "stats": {
     "total_trades": 23,
@@ -437,5 +437,5 @@
     "total_profit_usdt": 7.4289426913848615,
     "fees_usdt": 3.2853669047980922
   },
-  "last_report_date": "2026-12-20"
+  "last_report_date": "2026-12-21"
 }
